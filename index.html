@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zuxing Lu — Robotics &amp; Embodied AI</title>
+  <meta name="description" content="Zuxing Lu — Ph.D. Candidate at Southeast University and Visiting Ph.D. Student at MBZUAI. Research on Humanoid Robotics, Dexterous Manipulation, World-Action Models, and 3DGS SLAM." />
+  <link rel="canonical" href="https://beat-in-our-hearts.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Zuxing Lu — Robotics &amp; Embodied AI" />
+  <meta property="og:description" content="Ph.D. Candidate at Southeast University &amp; Visiting Ph.D. Student at MBZUAI. Humanoid Robotics, Dexterous Manipulation, World-Action Models, 3DGS &amp; SLAM." />
+  <meta property="og:url" content="https://beat-in-our-hearts.github.io/" />
+  <meta property="og:image" content="https://beat-in-our-hearts.github.io/assets/img/avatar.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash before CSS loads -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="#top">Zuxing Lu</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#opensource" class="nav-hide-sm">Open Source</a>
+        <a href="#education" class="nav-hide-sm">Education</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / About Section -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-name">Zuxing Lu</h1>
+          <p class="hero-subtitle">
+            Ph.D. Candidate, Southeast University
+            <span class="sep">&middot;</span>
+            Visiting Ph.D. Student, MBZUAI
+          </p>
+
+          <div class="hero-bio">
+            <p>
+              I am a Ph.D. candidate in the School of Automation at <strong>Southeast University (SEU)</strong>, advised by Prof. <strong>Changyin Sun</strong>. Currently, I am a Visiting Ph.D. Student in the Department of Robotics at the <strong>Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</strong>, working in the <strong>Robotics Cognition and Learning (RCL) Group</strong> led by Prof. <a href="https://xingxingzuo.github.io/" target="_blank" rel="noopener">Xingxing Zuo</a>.
+            </p>
+            <p>
+              My research focuses on enabling general-purpose embodied robots to perceive, retarget, predict, and act in complex physical environments. Specifically, I work across <strong>humanoid motion retargeting and whole-body control</strong>, <strong>contact-preserving dexterous manipulation</strong>, <strong>World-Action Models (WAMs)</strong>, and <strong>3D Gaussian Splatting semantic SLAM</strong>.
+            </p>
+          </div>
+
+          <div class="interest-list" aria-label="Research interests">
+            <span class="interest-pill">Humanoid Robotics</span>
+            <span class="interest-pill">Embodied AI</span>
+            <span class="interest-pill">Dexterous Manipulation</span>
+            <span class="interest-pill">World-Action Models</span>
+            <span class="interest-pill">3DGS &amp; SLAM</span>
+          </div>
+
+          <div class="profile-links">
+            <a class="profile-link-btn" href="https://scholar.google.com/citations?user=_XT168AAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0z" />
+              </svg>
+              Google Scholar
+            </a>
+            <a class="profile-link-btn" href="https://github.com/Beat-in-our-hearts" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z" />
+              </svg>
+              GitHub
+            </a>
+            <a class="profile-link-btn" href="https://orcid.org/0009-0002-2995-3625" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0a12 12 0 1 0 12 12A12 12 0 0 0 12 0zM8.36 17.57H6.74V8.42h1.62zm-.81-10.3a1.02 1.02 0 1 1 1.02-1.02 1.02 1.02 0 0 1-1.02 1.02zm10.45 5.74c0 3.01-1.92 4.56-4.78 4.56h-3.1V8.42h3.1c2.86 0 4.78 1.55 4.78 4.59zm-1.66 0c0-2.06-1.15-3.16-3.17-3.16h-1.43v6.29h1.43c2.02 0 3.17-1.09 3.17-3.13z" />
+              </svg>
+              ORCID
+            </a>
+            <!-- TODO: Update data-user / data-domain with your preferred email address -->
+            <button id="copy-email-btn" class="profile-link-btn" type="button" data-user="zuxing.lu" data-domain="seu.edu.cn" title="Click to copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Email
+            </button>
+            <!-- Optional: Uncomment after placing assets/cv.pdf in the repository
+            <a class="profile-link-btn" href="assets/cv.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              CV
+            </a>
+            -->
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="assets/img/avatar.jpg" alt="Portrait of Zuxing Lu" width="204" height="204" />
+          <!-- TODO: Update displayed contact email placeholder below -->
+          <div class="hero-meta-note">
+            Nanjing, China &amp; Abu Dhabi, UAE<br />
+            <code>zuxing.lu [at] seu.edu.cn</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">News</h2>
+        </div>
+
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">Dec 2026</span>
+            <span class="news-content">
+              Released <strong>EMR</strong>, a fast CPU-only kinematic motion retargeting toolkit for 14 humanoids, dexterous hands, and whole-body HOI
+              (<a href="https://arxiv.org/abs/2612.03948" target="_blank" rel="noopener">arXiv</a>,
+              <a href="https://rcl-robotics.github.io/emr-project/" target="_blank" rel="noopener">Project</a>,
+              <a href="https://github.com/Beat-in-our-hearts/EMR" target="_blank" rel="noopener">Code</a>).
+            </span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Nov 2026</span>
+            <span class="news-content">
+              <span class="news-badge">Award</span>
+              <strong>DexDuet</strong> won the <strong>Industry Innovation Award</strong> and <strong>2nd Place (Track 2: Robotic Grounding)</strong> at the <a href="https://nvidia-isaac.github.io/video_to_data/v2d_challenge/#leaderboard" target="_blank" rel="noopener">NVIDIA Video to Data (V2D) Challenge</a>, CoRL 2026!
+            </span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Sep 2026</span>
+            <span class="news-content">
+              Released our survey <strong>World-Action Models for Robot Learning and Control</strong> along with an interactive paper hub
+              (<a href="https://arxiv.org/abs/2609.16074" target="_blank" rel="noopener">arXiv</a>,
+              <a href="https://rcl-robotics.github.io/Awesome-World-Action-Models/" target="_blank" rel="noopener">Project</a>).
+            </span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Aug 2026</span>
+            <span class="news-content">
+              Joined the <strong>Robotics Cognition and Learning (RCL) Group</strong> at <strong>MBZUAI</strong> as a Visiting Ph.D. Student, working with Prof. <a href="https://xingxingzuo.github.io/" target="_blank" rel="noopener">Xingxing Zuo</a>.
+            </span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Jun 2026</span>
+            <span class="news-content">
+              <strong>M3imic</strong> was accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>! Code released at <a href="https://github.com/Renforce-Dynamics/MultiModalWBC" target="_blank" rel="noopener">MultiModalWBC</a>.
+            </span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025</span>
+            <span class="news-content">
+              <strong>GSFF-SLAM</strong> was accepted to <strong>Expert Systems with Applications (ESWA)</strong> (<a href="https://doi.org/10.1016/j.eswa.2025.129601" target="_blank" rel="noopener">DOI</a>).
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Publications</h2>
+          <span class="section-note">* corresponding author &middot; Click any figure to zoom</span>
+        </div>
+
+        <div class="pub-filters" role="group" aria-label="Filter publications by topic">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All (7)</button>
+          <button class="filter-btn" type="button" data-filter="selected" aria-pressed="false">Selected (5)</button>
+          <button class="filter-btn" type="button" data-filter="humanoid" aria-pressed="false">Humanoid &amp; Dexterous (3)</button>
+          <button class="filter-btn" type="button" data-filter="wam" aria-pressed="false">World-Action Models (3)</button>
+          <button class="filter-btn" type="button" data-filter="slam" aria-pressed="false">3DGS &amp; SLAM (1)</button>
+        </div>
+
+        <div class="pub-list">
+          <!-- 1. EMR -->
+          <article class="pub-card" data-tags="selected humanoid">
+            <div class="pub-media pub-media--dark" role="button" tabindex="0" aria-label="Zoom EMR teaser figure">
+              <img src="assets/img/emr.jpg" alt="EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands" loading="eager" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--preprint">arXiv 2026</span>
+                <span class="role-pill">First Author</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://rcl-robotics.github.io/emr-project/" target="_blank" rel="noopener">
+                  EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Zuxing Lu</span>, Jinyi Sun, Han Zhou, Changyin Sun*, Xingxing Zuo*
+              </p>
+              <p class="pub-tldr">
+                A unified CPU-only kinematic motion retargeting toolkit spanning 14 humanoid platforms, dexterous hands, and whole-body human&ndash;object interaction (HOI) with high speed and physical fidelity.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2612.03948" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-btn" href="https://rcl-robotics.github.io/emr-project/" target="_blank" rel="noopener">Project</a>
+                <a class="pub-btn" href="https://github.com/Beat-in-our-hearts/EMR" target="_blank" rel="noopener">Code</a>
+                <a class="pub-btn" href="https://youtu.be/x8dq0EiZ_So" target="_blank" rel="noopener">Video</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-emr" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-emr" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{lu2026emr,
+  title   = {EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands},
+  author  = {Lu, Zuxing and Sun, Jinyi and Zhou, Han and Sun, Changyin and Zuo, Xingxing},
+  journal = {arXiv preprint arXiv:2612.03948},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. DexDuet -->
+          <article class="pub-card" data-tags="selected humanoid">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom DexDuet teaser figure">
+              <img src="assets/img/dexduet.jpg" alt="DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--preprint">arXiv 2026</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://rcl-robotics.github.io/Dexduet.io/" target="_blank" rel="noopener">
+                  DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Haoran Zhang, Haokai Ding, Han Zhou, <span class="me">Zuxing Lu</span>, Heng Zhang, Xingxing Zuo*
+              </p>
+              <div class="pub-award">
+                Industry Innovation Award &amp; 2nd Place (Track 2), NVIDIA V2D Challenge @ CoRL 2026
+              </div>
+              <p class="pub-tldr">
+                Learns bimanual dexterous robot manipulation policies from a single human demonstration while explicitly preserving human hand&ndash;object contacts across diverse robot hands.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2611.30495" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-btn" href="https://rcl-robotics.github.io/Dexduet.io/" target="_blank" rel="noopener">Project</a>
+                <a class="pub-btn" href="https://github.com/HaoranZhangumich/DexDuet" target="_blank" rel="noopener">Code</a>
+                <a class="pub-btn" href="https://github.com/RCL-Robotics/nv-v2d-challenge-rcl-group-solution" target="_blank" rel="noopener">V2D Solution</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-dexduet" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-dexduet" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{zhang2026dexduet,
+  title   = {DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations},
+  author  = {Zhang, Haoran and Ding, Haokai and Zhou, Han and Lu, Zuxing and Zhang, Heng and Zuo, Xingxing},
+  journal = {arXiv preprint arXiv:2611.30495},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Utility-WAM -->
+          <article class="pub-card" data-tags="wam">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom Utility-WAM framework figure">
+              <img src="assets/img/utility-wam.png" alt="Utility-WAM: Correcting Future-Induced Action Changes" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--preprint">arXiv 2026</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2610.39367" target="_blank" rel="noopener">
+                  Utility-WAM: Correcting Future-Induced Action Changes
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Feihong Zhang, Xi Lin, Yulong Shi, <span class="me">Zuxing Lu</span>, Yanghong Mei, Zhaopeng Gu, Tingyu Yuan, Zihao Liang, Yinuo Wang, Zhaowen Li
+              </p>
+              <p class="pub-tldr">
+                Diagnoses the action delta caused by conditioning World-Action Models on generated visual futures and introduces a lightweight residual adapter with a pre-generation utility gate to selectively correct harmful shifts.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2610.39367" target="_blank" rel="noopener">arXiv</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-utility-wam" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-utility-wam" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{zhang2026utilitywam,
+  title   = {Utility-WAM: Correcting Future-Induced Action Changes},
+  author  = {Zhang, Feihong and Lin, Xi and Shi, Yulong and Lu, Zuxing and Mei, Yanghong and Gu, Zhaopeng and Yuan, Tingyu and Liang, Zihao and Wang, Yinuo and Li, Zhaowen},
+  journal = {arXiv preprint arXiv:2610.39367},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. ReSync -->
+          <article class="pub-card" data-tags="wam">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom ReSync teaser figure">
+              <img src="assets/img/resync.png" alt="ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--preprint">arXiv 2026</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2609.33944" target="_blank" rel="noopener">
+                  ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Xi Lin, Feihong Zhang, Yulong Shi, Yanghong Mei, <span class="me">Zuxing Lu</span>, Xiaofan Zhu, Zihao Liang, Zhirui Gao, Zhaowen Li
+              </p>
+              <p class="pub-tldr">
+                Resolves temporal clock mismatch between fast action decoding and slower visual world denoising in asynchronous WAMs by holding action commitment while advancing world evidence.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2609.33944" target="_blank" rel="noopener">arXiv</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-resync" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-resync" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{lin2026resync,
+  title   = {ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models},
+  author  = {Lin, Xi and Zhang, Feihong and Shi, Yulong and Mei, Yanghong and Lu, Zuxing and Zhu, Xiaofan and Liang, Zihao and Gao, Zhirui and Li, Zhaowen},
+  journal = {arXiv preprint arXiv:2609.33944},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. WAM Survey -->
+          <article class="pub-card" data-tags="selected wam">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom World-Action Models Survey figure">
+              <img src="assets/img/wam-survey.png" alt="World-Action Models for Robot Learning and Control: A Survey" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--preprint">arXiv 2026</span>
+                <span class="role-pill">First Author</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://rcl-robotics.github.io/Awesome-World-Action-Models/" target="_blank" rel="noopener">
+                  World-Action Models for Robot Learning and Control: A Survey
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Zuxing Lu</span>, Hongjia Zhai, Guanzhi Wang, Huajian Zeng, Jiaqi Yang, Jingyu Liu, Lei Cheng, Yuantai Zhang, Yuheng Qiu, Zezhou Cheng, Ivan Laptev, Danfei Xu, Benjamin Riviere, Giuseppe Loianno, Eric Xing, Xingxing Zuo
+              </p>
+              <p class="pub-tldr">
+                A systematic survey categorizing World-Action Models (WAMs) across architectures, pre-/post-training pipelines, datasets, and embodied control applications, paired with a maintained community paper hub.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2609.16074" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-btn" href="https://rcl-robotics.github.io/Awesome-World-Action-Models/" target="_blank" rel="noopener">Project</a>
+                <a class="pub-btn" href="https://github.com/RCL-Robotics/Awesome-World-Action-Models" target="_blank" rel="noopener">Awesome List</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-wam-survey" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-wam-survey" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{lu2026wamsurvey,
+  title   = {World-Action Models for Robot Learning and Control: A Survey},
+  author  = {Lu, Zuxing and Zhai, Hongjia and Wang, Guanzhi and Zeng, Huajian and Yang, Jiaqi and Liu, Jingyu and Cheng, Lei and Zhang, Yuantai and Qiu, Yuheng and Cheng, Zezhou and Laptev, Ivan and Xu, Danfei and Riviere, Benjamin and Loianno, Giuseppe and Xing, Eric and Zuo, Xingxing},
+  journal = {arXiv preprint arXiv:2609.16074},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. M3imic -->
+          <article class="pub-card" data-tags="selected humanoid">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom M3imic architecture figure">
+              <img src="assets/img/m3imic.png" alt="M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--journal">IEEE RA-L 2026</span>
+                <span class="role-pill">First Author</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2606.04829" target="_blank" rel="noopener">
+                  M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Zuxing Lu</span>, Ziang Zheng, Yao Lyu, Jingyu Liu, Feihong Zhang, Song Lu, Xin Yuan, Changyin Sun*, Xingxing Zuo*, Shengbo Eben Li*
+              </p>
+              <p class="pub-tldr">
+                Unifies heterogeneous motion reference modalities—dense robot joints, human SMPL-X poses, and sparse end-effector poses—in a shared latent space for zero-shot whole-body humanoid control on Unitree G1.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://arxiv.org/abs/2606.04829" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-btn" href="https://github.com/Renforce-Dynamics/MultiModalWBC" target="_blank" rel="noopener">Code</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-m3imic" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-m3imic" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{lu2026m3imic,
+  title   = {M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking},
+  author  = {Lu, Zuxing and Zheng, Ziang and Lyu, Yao and Liu, Jingyu and Zhang, Feihong and Lu, Song and Yuan, Xin and Sun, Changyin and Zuo, Xingxing and Li, Shengbo Eben},
+  journal = {IEEE Robotics and Automation Letters (RA-L)},
+  volume  = {11},
+  number  = {8},
+  pages   = {9843--9850},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. GSFF-SLAM -->
+          <article class="pub-card" data-tags="selected slam">
+            <div class="pub-media pub-media--diagram" role="button" tabindex="0" aria-label="Zoom GSFF-SLAM teaser figure">
+              <img src="assets/img/gsff-slam.png" alt="GSFF-SLAM: 3D Semantic Gaussian Splatting SLAM via Feature Field" loading="lazy" />
+              <span class="pub-media-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-badges">
+                <span class="venue-pill venue-pill--journal">ESWA 2026</span>
+                <span class="role-pill">First Author</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1016/j.eswa.2025.129601" target="_blank" rel="noopener">
+                  GSFF-SLAM: 3D Semantic Gaussian Splatting SLAM via Feature Field
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Zuxing Lu</span>, Xin Yuan, Shaowen Yang, Jingyu Liu, Changyin Sun*
+              </p>
+              <p class="pub-tldr">
+                A dense 3D semantic SLAM system built on 3D Gaussian Splatting that decouples N-dimensional feature-field optimization from geometric reconstruction for robust online segmentation and dense feature rendering.
+              </p>
+              <div class="pub-actions">
+                <a class="pub-btn" href="https://doi.org/10.1016/j.eswa.2025.129601" target="_blank" rel="noopener">Journal (DOI)</a>
+                <a class="pub-btn" href="https://arxiv.org/abs/2504.19409" target="_blank" rel="noopener">arXiv</a>
+                <button class="pub-btn" type="button" data-bib-toggle="bib-gsff-slam" aria-expanded="false">BibTeX</button>
+              </div>
+              <div id="bib-gsff-slam" class="bibtex-box">
+                <div class="bibtex-header">
+                  <span>BibTeX</span>
+                  <button class="copy-bib-btn" type="button">Copy</button>
+                </div>
+                <pre>@article{lu2026gsffslam,
+  title   = {GSFF-SLAM: 3D semantic Gaussian splatting SLAM via feature field},
+  author  = {Lu, Zuxing and Yuan, Xin and Yang, Shaowen and Liu, Jingyu and Sun, Changyin},
+  journal = {Expert Systems with Applications},
+  volume  = {298},
+  pages   = {129601},
+  year    = {2026},
+  doi     = {10.1016/j.eswa.2025.129601}
+}</pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open-Source Software Section -->
+    <section id="opensource" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Open Source</h2>
+          <a class="section-note" href="https://github.com/Beat-in-our-hearts" target="_blank" rel="noopener">All repositories on GitHub &rarr;</a>
+        </div>
+
+        <div class="oss-grid">
+          <a class="oss-card" href="https://github.com/Beat-in-our-hearts/EMR" target="_blank" rel="noopener">
+            <div class="oss-top">
+              <span class="oss-name">EMR</span>
+              <span class="oss-tag">Motion Retargeting</span>
+            </div>
+            <p class="oss-desc">CPU-only kinematic motion retargeting for 14 humanoids, dexterous hands, and whole-body HOI across Linux, macOS, and Windows.</p>
+            <span class="oss-repo">Beat-in-our-hearts/EMR</span>
+          </a>
+
+          <a class="oss-card" href="https://github.com/Renforce-Dynamics/MultiModalWBC" target="_blank" rel="noopener">
+            <div class="oss-top">
+              <span class="oss-name">MultiModalWBC (M3imic)</span>
+              <span class="oss-tag">Humanoid WBC</span>
+            </div>
+            <p class="oss-desc">IsaacLab-based whole-body control framework uniting robot proprioception with heterogeneous human motion conditions on Unitree G1.</p>
+            <span class="oss-repo">Renforce-Dynamics/MultiModalWBC</span>
+          </a>
+
+          <a class="oss-card" href="https://github.com/RCL-Robotics/Awesome-World-Action-Models" target="_blank" rel="noopener">
+            <div class="oss-top">
+              <span class="oss-name">Awesome-World-Action-Models</span>
+              <span class="oss-tag">Survey &amp; Hub</span>
+            </div>
+            <p class="oss-desc">Curated taxonomy, paper tracker, and structured reading reports for World-Action Models in robot learning and control.</p>
+            <span class="oss-repo">RCL-Robotics/Awesome-World-Action-Models</span>
+          </a>
+
+          <a class="oss-card" href="https://github.com/Beat-in-our-hearts/Lab2Mujoco_Sim2Sim" target="_blank" rel="noopener">
+            <div class="oss-top">
+              <span class="oss-name">Lab2Mujoco_Sim2Sim</span>
+              <span class="oss-tag">Sim2Sim Toolkit</span>
+            </div>
+            <p class="oss-desc">Lightweight Python Sim2Sim validation bridge for transferring RL locomotion and WBC policies from IsaacLab to MuJoCo.</p>
+            <span class="oss-repo">Beat-in-our-hearts/Lab2Mujoco_Sim2Sim</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Honors Section -->
+    <section id="education" class="section">
+      <div class="container two-col-section">
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">Education &amp; Visiting</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item timeline-item--active">
+              <div class="timeline-period">Aug 2026 &ndash; Aug 2027</div>
+              <div class="timeline-org">Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</div>
+              <div class="timeline-role">Visiting Ph.D. Student, Department of Robotics &middot; RCL Group (Prof. Xingxing Zuo)</div>
+            </div>
+            <div class="timeline-item timeline-item--active">
+              <div class="timeline-period">Feb 2025 &ndash; Present</div>
+              <div class="timeline-org">Southeast University (SEU)</div>
+              <div class="timeline-role">Ph.D. Candidate, School of Automation (Prof. Changyin Sun)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Sep 2023 &ndash; Feb 2025</div>
+              <div class="timeline-org">Southeast University (SEU)</div>
+              <div class="timeline-role">M.S. Candidate, School of Automation (Successive M.S.&ndash;Ph.D. Track)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Aug 2019 &ndash; Jun 2023</div>
+              <div class="timeline-org">Southeast University (SEU)</div>
+              <div class="timeline-role">B.Eng., School of Automation</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">Selected Honors</h2>
+          </div>
+          <ul class="honors-list">
+            <li class="honor-item">
+              <div class="honor-title">Industry Innovation Award</div>
+              <div class="honor-meta">NVIDIA Video to Data (V2D) Challenge, CoRL 2026 &middot; Team MBZUAI-RCL Group (<em>DexDuet</em>)</div>
+            </li>
+            <li class="honor-item">
+              <div class="honor-title">2nd Place — Track 2 (Robotic Grounding)</div>
+              <div class="honor-meta">NVIDIA Video to Data (V2D) Challenge, CoRL 2026 &middot; Team MBZUAI-RCL Group</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Zuxing Lu</span>
+      <span>Last updated Dec 2026 &middot; <a href="#top">Back to top &uarr;</a></span>
+    </div>
+  </footer>
+
+  <!-- Image Zoom Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Figure preview">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
